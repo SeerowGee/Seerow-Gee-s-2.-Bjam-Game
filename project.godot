@@ -12,9 +12,13 @@ config_version=5
 
 config/name="Seerow Gees 2. Bjam Game"
 config/tags=PackedStringArray("bjam", "seerow_gee")
-run/main_scene="uid://do7s2r6w7ih3w"
+run/main_scene="uid://bf27o8mwdoy3"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+Signals="*uid://c5m6tbke8sik8"
 
 [input]
 
