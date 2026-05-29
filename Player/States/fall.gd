@@ -14,7 +14,7 @@ func process_physics(delta: float):
 	
 	if parent.velocity.x != 0:
 		parent.animation.flip_h = movement < 0
-	parent.velocity.x = movement * delta
+	parent.velocity.x = movement
 	parent.move_and_slide()
 	
 	if parent.is_on_floor():

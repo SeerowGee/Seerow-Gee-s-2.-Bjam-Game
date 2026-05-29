@@ -1,0 +1,6 @@
+[gd_resource type="Curve" format=3 uid="uid://by3mfpk34736e"]
+
+[resource]
+_limits = [0.0, 1.0, 0.0, 900.0]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(900, 1), 0.0, 0.0, 0, 0]
+point_count = 2

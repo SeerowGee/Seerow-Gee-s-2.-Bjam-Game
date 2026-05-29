@@ -4,7 +4,6 @@ const PLAYER = preload("res://Player/player.tscn")
 
 @onready var player_spawn_point: Marker2D = $PlayerSpawnPoint
 
-
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	Signals.player_died.connect(spawn_player)

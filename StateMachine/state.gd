@@ -5,7 +5,12 @@ extends Node
 var animation_name: String
 
 @export
-var move_speed: float = 15000
+var move_speed: float = 300
+
+@export
+var run_speed: float = 500.0
+
+var speed: float
 
 var Gravity: int = ProjectSettings.get_setting("physics/2d/default_gravity")
 

@@ -16,14 +16,14 @@ func enter():
 func process_frame(delta: float):
 	parent.velocity.y += Gravity * delta
 	
-	var movement = Input.get_axis("move_left", "move_right") * move_speed 
+	var movement = Input.get_axis("move_left", "move_right") * move_speed
 	
 	if parent.velocity.y > 0:
 		return fall_state
 	
 	if parent.velocity.x != 0:
 		parent.animation.flip_h = movement < 0
-	parent.velocity.x = movement * 2 * delta
+	parent.velocity.x = movement 
 	parent.move_and_slide()
 	
 	if parent.is_on_floor():
