@@ -1,4 +1,4 @@
-class_name Player extends CharacterBody2D
+extends CharacterBody2D
 
 @onready var animation: AnimatedSprite2D = $Animation
 @onready var state_machine: Node = $StateMachine

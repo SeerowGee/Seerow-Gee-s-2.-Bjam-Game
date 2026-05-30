@@ -1,4 +1,4 @@
-extends CharacterBody2D
+class_name Player extends CharacterBody2D
 
 @onready var animation: AnimatedSprite2D = $Animation
 
@@ -33,8 +33,8 @@ func _physics_process(delta: float) -> void:
 	
 	if not is_on_floor():
 		velocity.y += current_gravity * delta
-		accel += air_control
 		friction = 0.0
+		velocity.x = direction * base_speed
 	
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y -= current_jump_force
